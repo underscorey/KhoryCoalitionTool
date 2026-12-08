@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Coalition Visualizer"
+version = "1.0.0"
+id = "artifacts/coalition-tool"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+localPort = 21535
+name = "web"
+paths = ["/"]
+
+[services.development]
+run = "pnpm --filter @workspace/coalition-tool run dev"
+
+[services.env]
+PORT = "21535"
+BASE_PATH = "/"
+
+[services.production]
+build = ["pnpm", "--filter", "@workspace/coalition-tool", "run", "build"]
+publicDir = "artifacts/coalition-tool/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"

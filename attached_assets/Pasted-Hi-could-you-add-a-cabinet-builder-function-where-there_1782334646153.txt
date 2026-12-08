@@ -1,0 +1,37 @@
+Hi could you add a 'cabinet builder' function, where there's a button above the coalition score taking you to a seperate tab where you can build an interactive cabinet visual. It will have square portraits of prominent members from each party and allow you to drag em into the cabinet. It will be customizable, and should be an option to add additional cabinet spots or custom individuals. Each square shall color around them signalling the individuals party, alongside a little text in the bottom right corner of the square spelling out their name. There shall be an option to duplicate a square if you right click on it, so you can have one person in multiple spots; duplicates are removed when dragged out of the coalition.
+
+Generic 1992 cabinet
+First Minister Támáz Dávitan
+Second Minister Knut Nozadze
+Minister for Economy, Finance, and Trade Ili Nakáni
+Minister for Foreign Affairs Ieremia Ágravian
+Minister for Defence and Veterans' Affairs Pyotr Chigorin
+Minister for Justice and Public Safety Knut Nozadze
+Minister for Agriculture and Rural Affairs Gartios Djánklerus
+Minister for Labour Frederik Ordzhonikidze
+Minister for Infrastructure, Transportation, and Energy Bran Shveitsash
+Minister for Housing and Urban Development Gevroki Raston
+Minister for Health Grigol Snajder
+Minister for Education Andreiy Shuvetavili
+Minister for the Interior and Social Welfare Badshah Ohanyan
+Minister for Dovlistan Farid Quliyev
+Minister for Science, Technology, and Innovation Ándro Eniucin
+Minister for Intergovernmental Affairs Gartios Djánklerus
+Minister for Culture and Equality Kákasos Mádácvili
+
+Nov 1991:
+First Minister: Támáz Dávitan
+Second Minister: Artoyt Kukava
+Minister of the Economy: Artoyt Kukava
+Minister of Foreign Affairs: Siegfried Drago
+Minister of Defence: Ánasteija Jáparidze
+Minister of Justice: Knut Nozadze
+Minister of Labour: Frederik Ordzhonikidze
+Minister of Infrastructure: Alexsandr Gloveli (IPA one)
+Minister of Agriculture: Gartios Djánklerus
+Ministert of Health: Grigol Snajder
+Minister of Education: Kári ßákvertia
+
+Also create a sidebar to the cabinet named "Speaker of the National Assembly" which is located on the side and clearly separate from the cabinet but still in the tab.
+1992 - Kári ßákvertia
+Nov 1991 - Badshah Ohanyan

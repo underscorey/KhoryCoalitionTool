@@ -1,0 +1,19 @@
+First I'd like some very short and quick fixes, make Kári Bákvertia also be Minister for Economy, Finance and Trade
+
+Rename Interfaith Solidarity Movement in both presets to Solidarity - Religious Democrats
+
+remove the ' in Independnet Peasants' Association in both presets
+
+now once these quick and easy fixes are done I have a much larger project for you to work on, I'd like you to add a button on the screen above the cabinet builder that says "Khory: The Game" and require a password to enter, that being "Nakani69"
+
+After having entered the password, you're asked if you're sure, before you're taken to a completely different interface outside of the main tool which is a game.
+
+There you pick which party you want to play with each party displayed as a block (with their respective colors) going from left-to-right as follows; DLPK-KD-PDDP-IPA-LU-TEEL-S-KPP
+
+Once you've selected which party to play as, you're taken to a screen similiar to the one in the coalition builder, but with all the options to edit gone with a decision maker thing in the middle, and the party list on the sides showing the current state of polling
+
+You then make decisions in the middle out of a few different options based on if you're party is in government or not
+
+On the bottom right there should be an option called "campaigning" where you have three figures (all from the cabinet builder) from your party that you can select, with a leader of particular importance. You can only select a new one if the current ones' removed.
+
+Each parties starting ones shall be DLPK: Ágravian (leader, democratic socialist), Cigorin (social democrat), (Tovmásian, socialist) KD: Dávitan (leader, social democrat), Snajder (democratic socialist), third starts empty PDDP: Nozadze (leader, liberal), rest start empty IPA: Djánklerus (leader, liberal), Bákvertia (social democrat), third spot starts empty LU: Beridze (leader, neoliberal), Djáci (liberal), third spot empty TEEL: Rokva (leader, neoliberal), Vachnadze (conservative), Hamo Murray (liberal) S: Mosidze (leader, religious democrat), rest empty KPP: Yakolev (leader, conservative), Toreli (conservative), third spot empty

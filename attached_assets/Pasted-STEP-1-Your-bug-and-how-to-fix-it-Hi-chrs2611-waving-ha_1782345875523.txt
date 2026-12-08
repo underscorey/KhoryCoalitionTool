@@ -1,0 +1,69 @@
+STEP 1 — Your bug, and how to fix it
+
+Hi @chrs2611 :waving_hand:
+
+Your error (“Failed to check for database diff: The endpoint has been disabled”) means one simple thing: your database engine is paused. When you republish, Replit tries to compare your database schema… but the database is asleep, so it gets stuck. You just need to wake it up:
+
+Open your project’s Database panel.
+
+In the dropdown, select Development → if an “Unpause database” button appears, click it.
+
+Switch to Production → unpause it there too if the option shows up.
+
+Relaunch the republish.
+
+:backhand_index_pointing_right: If the “Unpause” button doesn’t appear, it’s often a conflicting DATABASE_URL secret hiding it: go to your Secrets panel, remove/fix the extra DATABASE_URL entry, then try again. (Other possible causes: an unpaid invoice, or an old shared legacy database that needs migrating to your own production database.)
+
+STEP 2 — Understanding the environment around your app
+
+Let me add something, because this bug points to something that isn’t always obvious, even after you’ve been using Replit for a while: on Replit, you don’t just “ask the AI to build, then publish.” There’s a whole environment around your code, and understanding it will save you from 80% of blockers like this one.
+
+The key thing to remember: building ≠ publishing. You actually have two separate environments:
+
+your Workspace (where you develop and test),
+
+your published app / Deployment (a separate production environment, with its own database and its own secrets).
+
+That’s exactly why your bug happens: it’s the production database that’s asleep, not the dev one.
+
+Around your code, you also have:
+
+Secrets: the vault for your API keys, passwords, DATABASE_URL (never in the code).
+
+Database: your PostgreSQL database — it has to be managed, it can pause, and dev and prod are separate.
+
+Shell: a terminal to run commands manually.
+
+Deployments (VM / Autoscale): the engine that hosts your published app.
+
+Git: the history of your versions (to roll back, track changes).
+
+Workflows: the commands that start your app.
+
+You don’t need to master all of it at once, but keeping in mind that dev and prod are two separate worlds changes everything.
+
+STEP 3 — Using the Agent (and its tools) to diagnose and protect yourself
+
+One last point, the most useful in the long run. The Replit Agent isn’t just for building — it can also diagnose and repair. Learn to use it like an engineer, not just an executor:
+
+For your current bug: just paste the error and ask “my deployment fails with this error, diagnose and fix it.” It can inspect the state of your database, your secrets, and your deployment config.
+
+The Architect (code review): the Agent can analyze your code in depth, spot bugs, and assess your strategy. Ask it “review my deployment configuration” before you publish.
+
+Automated tests: ask it “write tests and run them before every publish.” A bug caught in testing = a bug your client will never see.
+
+Set up a simple protocol, to repeat every time:
+
+The Agent builds the feature.
+
+You ask it for a review (architect) + to run the tests.
+
+You check that the production database is awake.
+
+You publish.
+
+You note recurring bugs somewhere (this becomes your memory).
+
+With this routine, you go from “I ask and cross my fingers” to “I control what I ship.” :flexed_biceps:
+
+Good luck, and welcome to the community!
